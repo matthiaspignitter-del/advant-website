@@ -44,8 +44,9 @@
     background: rgba(242,237,228,0.93); backdrop-filter: blur(14px);
     border-bottom: 1px solid var(--border);
   }
-  .nav-logo { font-size: 19px; font-weight: 700; letter-spacing: -0.02em; color: var(--charcoal); cursor: pointer; display: flex; align-items: center; gap: 8px; }
-  .nav-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); }
+  .nav-logo { cursor: pointer; display: flex; align-items: center; }
+  .nav-logo-img { height: 32px; width: auto; display: block; }
+  .nav-dot { display: none; }
   .nav-links { display: flex; gap: 4px; list-style: none; }
   .nav-links a { display: block; padding: 8px 14px; border-radius: 7px; font-size: 13px; font-weight: 500; color: var(--muted); text-decoration: none; cursor: pointer; transition: all 0.18s; }
   .nav-links a:hover { color: var(--charcoal); background: rgba(26,26,24,0.04); }
@@ -98,8 +99,9 @@
   /* FOOTER */
   footer { background: var(--charcoal); color: var(--sand); padding: 64px 44px 38px; }
   .fg { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; padding-bottom: 44px; border-bottom: 1px solid rgba(255,255,255,0.07); }
-  .fl { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
-  .fl-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); }
+  .fl { margin-bottom: 14px; display: flex; align-items: center; }
+  .fl-logo-img { height: 28px; width: auto; display: block; }
+  .fl-dot { display: none; }
   .fd { font-size: 13px; opacity: 0.45; line-height: 1.7; max-width: 250px; }
   .fc h4 { font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.35; margin-bottom: 16px; }
   .fc a { display: block; font-size: 13px; opacity: 0.55; text-decoration: none; color: var(--sand); margin-bottom: 9px; cursor: pointer; transition: opacity 0.2s; }
@@ -455,7 +457,7 @@
 <body>
 
 <nav>
-  <div class="nav-logo" onclick="showPage('home')"><div class="nav-dot"></div>ADVANT</div>
+  <div class="nav-logo" onclick="showPage('home')"><img src="logo.png" alt="ADVANT" class="nav-logo-img"></div>
   <ul class="nav-links">
     <li><a onclick="showPage('home')"    id="nav-home" class="active">Start</a></li>
     <li><a onclick="showPage('tennis')"  id="nav-tennis">Tennis</a></li>
@@ -579,7 +581,7 @@
 
   <footer>
     <div class="fg">
-      <div><div class="fl"><div class="fl-dot"></div>ADVANT</div><p class="fd">Racket Sports Academy für Tennis und Padel — Entwicklung mit System.</p></div>
+      <div><div class="fl"><img src="logo-white.png" alt="ADVANT" class="fl-logo-img"></div><p class="fd">Racket Sports Academy für Tennis und Padel — Entwicklung mit System.</p></div>
       <div class="fc"><h4>Tennis</h4><a onclick="showPage('tennis')">Pathway & Kurse</a><a onclick="showPage('tennis')">BASE · PRO</a><a onclick="showPage('tennis')">Match Check</a></div>
       <div class="fc"><h4>Padel</h4><a onclick="showPage('padel')">Pathway & Kurse</a><a onclick="showPage('padel')">BASE · PRO</a><a onclick="showPage('padel')">Match Check</a></div>
       <div class="fc"><h4>Mehr</h4><a onclick="showPage('camps')">Camps Kroatien</a><a onclick="showPage('corporate')">Teambuilding</a><a onclick="showPage('news')">Aktuelles & Events</a><a onclick="showPage('about')">Über uns</a><a onclick="showPage('contact')">Kontakt</a></div>
@@ -793,7 +795,7 @@
 
   <footer>
     <div class="fg">
-      <div><div class="fl"><div class="fl-dot"></div>ADVANT</div><p class="fd">Racket Sports Academy — Entwicklung mit System.</p></div>
+      <div><div class="fl"><img src="logo-white.png" alt="ADVANT" class="fl-logo-img"></div><p class="fd">Racket Sports Academy — Entwicklung mit System.</p></div>
       <div class="fc"><h4>Tennis</h4><a onclick="showPage('tennis')">Pathway</a><a onclick="showPage('tennis')">Entwicklung</a><a onclick="showPage('tennis')">Match Check</a></div>
       <div class="fc"><h4>Padel</h4><a onclick="showPage('padel')">Pathway</a><a onclick="showPage('padel')">Entwicklung</a><a onclick="showPage('padel')">Match Check</a></div>
       <div class="fc"><h4>Mehr</h4><a onclick="showPage('camps')">Camps</a><a onclick="showPage('corporate')">Teambuilding</a><a onclick="showPage('news')">Aktuelles & Events</a><a onclick="showPage('about')">Über uns</a><a onclick="showPage('contact')">Kontakt</a></div>
@@ -1004,7 +1006,7 @@
 
   <footer>
     <div class="fg">
-      <div><div class="fl"><div class="fl-dot"></div>ADVANT</div><p class="fd">Racket Sports Academy — Entwicklung mit System.</p></div>
+      <div><div class="fl"><img src="logo-white.png" alt="ADVANT" class="fl-logo-img"></div><p class="fd">Racket Sports Academy — Entwicklung mit System.</p></div>
       <div class="fc"><h4>Tennis</h4><a onclick="showPage('tennis')">Pathway</a><a onclick="showPage('tennis')">Entwicklung</a><a onclick="showPage('tennis')">Match Check</a></div>
       <div class="fc"><h4>Padel</h4><a onclick="showPage('padel')">Pathway</a><a onclick="showPage('padel')">Entwicklung</a><a onclick="showPage('padel')">Match Check</a></div>
       <div class="fc"><h4>Mehr</h4><a onclick="showPage('camps')">Camps</a><a onclick="showPage('corporate')">Teambuilding</a><a onclick="showPage('news')">Aktuelles & Events</a><a onclick="showPage('about')">Über uns</a><a onclick="showPage('contact')">Kontakt</a></div>
@@ -1140,7 +1142,7 @@
 
   <footer>
     <div class="fg">
-      <div><div class="fl"><div class="fl-dot"></div>ADVANT</div><p class="fd">Racket Sports Academy — Entwicklung mit System.</p></div>
+      <div><div class="fl"><img src="logo-white.png" alt="ADVANT" class="fl-logo-img"></div><p class="fd">Racket Sports Academy — Entwicklung mit System.</p></div>
       <div class="fc"><h4>Tennis</h4><a onclick="showPage('tennis')">Pathway</a><a onclick="showPage('tennis')">Entwicklung</a></div>
       <div class="fc"><h4>Padel</h4><a onclick="showPage('padel')">Pathway</a><a onclick="showPage('padel')">Entwicklung</a></div>
       <div class="fc"><h4>Mehr</h4><a onclick="showPage('camps')">Camps</a><a onclick="showPage('corporate')">Teambuilding</a><a onclick="showPage('news')">Aktuelles & Events</a><a onclick="showPage('about')">Über uns</a><a onclick="showPage('contact')">Kontakt</a></div>
@@ -1306,7 +1308,7 @@
 
   <footer>
     <div class="fg">
-      <div><div class="fl"><div class="fl-dot"></div>ADVANT</div><p class="fd">Racket Sports Academy — Entwicklung mit System.</p></div>
+      <div><div class="fl"><img src="logo-white.png" alt="ADVANT" class="fl-logo-img"></div><p class="fd">Racket Sports Academy — Entwicklung mit System.</p></div>
       <div class="fc"><h4>Tennis</h4><a onclick="showPage('tennis')">Pathway</a><a onclick="showPage('tennis')">Entwicklung</a></div>
       <div class="fc"><h4>Padel</h4><a onclick="showPage('padel')">Pathway</a><a onclick="showPage('padel')">Entwicklung</a></div>
       <div class="fc"><h4>Mehr</h4><a onclick="showPage('camps')">Camps</a><a onclick="showPage('corporate')">Teambuilding</a><a onclick="showPage('news')">Aktuelles & Events</a><a onclick="showPage('about')">Über uns</a><a onclick="showPage('contact')">Kontakt</a></div>
@@ -1412,7 +1414,7 @@
 
   <footer>
     <div class="fg">
-      <div><div class="fl"><div class="fl-dot"></div>ADVANT</div><p class="fd">Racket Sports Academy — Entwicklung mit System.</p></div>
+      <div><div class="fl"><img src="logo-white.png" alt="ADVANT" class="fl-logo-img"></div><p class="fd">Racket Sports Academy — Entwicklung mit System.</p></div>
       <div class="fc"><h4>Tennis</h4><a onclick="showPage('tennis')">Pathway</a><a onclick="showPage('tennis')">Entwicklung</a></div>
       <div class="fc"><h4>Padel</h4><a onclick="showPage('padel')">Pathway</a><a onclick="showPage('padel')">Entwicklung</a></div>
       <div class="fc"><h4>Mehr</h4><a onclick="showPage('camps')">Camps</a><a onclick="showPage('corporate')">Teambuilding</a><a onclick="showPage('news')">Aktuelles & Events</a><a onclick="showPage('about')">Über uns</a><a onclick="showPage('contact')">Kontakt</a></div>
@@ -1484,7 +1486,7 @@
 
   <footer>
     <div class="fg">
-      <div><div class="fl"><div class="fl-dot"></div>ADVANT</div><p class="fd">Racket Sports Academy — Entwicklung mit System.</p></div>
+      <div><div class="fl"><img src="logo-white.png" alt="ADVANT" class="fl-logo-img"></div><p class="fd">Racket Sports Academy — Entwicklung mit System.</p></div>
       <div class="fc"><h4>Tennis</h4><a onclick="showPage('tennis')">Pathway</a><a onclick="showPage('tennis')">Entwicklung</a></div>
       <div class="fc"><h4>Padel</h4><a onclick="showPage('padel')">Pathway</a><a onclick="showPage('padel')">Entwicklung</a></div>
       <div class="fc"><h4>Mehr</h4><a onclick="showPage('camps')">Camps</a><a onclick="showPage('corporate')">Teambuilding</a><a onclick="showPage('news')">Aktuelles & Events</a><a onclick="showPage('about')">Über uns</a><a onclick="showPage('contact')">Kontakt</a></div>
@@ -1531,7 +1533,7 @@
   </div>
   <footer>
     <div class="fg">
-      <div><div class="fl"><div class="fl-dot"></div>ADVANT</div><p class="fd">Racket Sports Academy — Entwicklung mit System.</p></div>
+      <div><div class="fl"><img src="logo-white.png" alt="ADVANT" class="fl-logo-img"></div><p class="fd">Racket Sports Academy — Entwicklung mit System.</p></div>
       <div class="fc"><h4>Tennis</h4><a onclick="showPage('tennis')">Pathway</a><a onclick="showPage('tennis')">Entwicklung</a></div>
       <div class="fc"><h4>Padel</h4><a onclick="showPage('padel')">Pathway</a><a onclick="showPage('padel')">Entwicklung</a></div>
       <div class="fc"><h4>Mehr</h4><a onclick="showPage('camps')">Camps</a><a onclick="showPage('corporate')">Teambuilding</a><a onclick="showPage('news')">Aktuelles & Events</a><a onclick="showPage('about')">Über uns</a><a onclick="showPage('contact')">Kontakt</a></div>
